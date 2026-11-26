@@ -57,10 +57,26 @@ A suite of security & intrusion detection tools built from the ground up with pe
 ## 🦀 Rustacean Corner
 
 ```text
-    _~^~^~_
-\) /  o o  \ (/   "Memory safety:  100% ✅
-  '_   -   _'      Null pointers:  0 ❌
-  / '-----' \      Sleep schedule: unsafe { undefined_behavior() } 🔥"
+       _~^~^~_
+   \) /  o o  \ (/
+     '_   -   _'
+     / '-----' \
+
+  Memory safety:       100%        ✅
+  Null pointers:       0           ✅
+  Runtime performance: 0.002s      ⚡
+  Binary size:         tiny        📦
+  Memory usage:        minimal     ✅
+  Dependencies:        384 crates  📦
+
+  Compile time:        3 business days 💀
+  CPU temperature:     98°C        🔥
+  Fan speed:           Boeing 747  ✈️
+  Room temperature:    +15°C       🌋
+  mold installed:      false       💀
+  Sleep schedule:      undefined behavior
+  Social life:         Option::None
+  Brain:               moved into Rust 🦀
 ```
 
 ```rust
