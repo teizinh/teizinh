@@ -15,12 +15,12 @@
 </div>
 
 ```text
-┌─ salvador@estg:~ ──────────────────────────────────────────────────────────────────┐
-│ $ whoami   ➜ Salvador Pontes (teizinh)                                             │
-│ $ focus    ➜ NIDS, Honeypots, Raw Packet Inspection, SIEM, Linux Hardening         │
-│ $ stack    ➜ Rust (Tokio / Ratatui / pnet) • Java • Kotlin • Python • Bash         │
+┌─ salvador@estg:~ ──────────────────────────────────────────────────────────────────────┐
+│ $ whoami   ➜ Salvador Pontes (teizinh)                                                 │
+│ $ focus    ➜ NIDS, Honeypots, Raw Packet Inspection, SIEM, Linux Hardening             │
+│ $ stack    ➜ Rust • C / C++ • Java • Kotlin • Python • Bash • SQL                      │
 │ $ lab      ➜ Fedora Workstation (Wayland) + Debian Home Server (Tailscale / WireGuard) │
-└────────────────────────────────────────────────────────────────────────────────────┘
+└────────────────────────────────────────────────────────────────────────────────────────┘
 ```
 
 ---
@@ -48,7 +48,7 @@ A suite of security & intrusion detection tools built from the ground up with pe
 
 ## 🧰 Core Stack & Tooling
 
-* **Languages:** Rust, Java, Kotlin, Python, Bash, SQL
+* **Languages:** Rust, C, C++, Java, Kotlin, Python, Bash, SQL
 * **Networking & Security:** Raw Sockets (`AF_PACKET`), `nftables` / `iptables`, WireGuard / Tailscale, OpenSSL, MITRE ATT&CK
 * **Systems & Tooling:** Fedora & Debian Linux, `systemd`, Podman / Docker, Git / GitHub Actions CI/CD, `mold` linker
 
