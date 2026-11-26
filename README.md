@@ -54,6 +54,26 @@ A suite of security & intrusion detection tools built from the ground up with pe
 
 ---
 
+## 🦀 Rustacean Corner
+
+```text
+    _~^~^~_
+\) /  o o  \ (/   "Memory safety:  100% ✅
+  '_   -   _'      Null pointers:  0 ❌
+  / '-----' \      Sleep schedule: unsafe { undefined_behavior() } 🔥"
+```
+
+```rust
+fn weekend_plans(brain: String) {
+    let sentinela = brain;
+    // error[E0382]: use of moved value: `brain`
+    // note: `brain` was already moved into rewriting everything in Rust 🦀
+    let social_life = brain;
+}
+```
+
+---
+
 <div align="center">
   <sub>🔧 <em>Built with Rust, curiosity, and too many late-night terminal sessions.</em></sub>
 </div>
